@@ -22,7 +22,7 @@ pub struct Actor {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ActorEndpoints {
     #[serde(rename = "sharedInbox")]
-    pub shared_inbox: String,
+    pub shared_inbox: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

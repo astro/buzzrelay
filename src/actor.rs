@@ -144,7 +144,7 @@ impl Actor {
             }),
             inbox: self.uri(),
             endpoints: Some(activitypub::ActorEndpoints {
-                shared_inbox: format!("https://{}/instance/{}", self.host, self.host),
+                shared_inbox: Some(format!("https://{}/instance/{}", self.host, self.host)),
             }),
             outbox: Some(format!("{}/outbox", self.uri())),
             public_key: activitypub::ActorPublicKey {
