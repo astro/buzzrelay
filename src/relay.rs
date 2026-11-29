@@ -131,11 +131,9 @@ fn spawn_worker(client: Arc<reqwest::Client>) -> Sender<Job> {
             } else {
                 // success
                 errors = 0;
-                systemd::daemon::notify(
-                    false, [
-                        (systemd::daemon::STATE_WATCHDOG, "1")
-                    ].iter()
-                ).unwrap();
+                systemd::daemon::notify([
+                    (systemd::daemon::STATE_WATCHDOG, "1")
+                ].iter()).unwrap();
             }
         }
 

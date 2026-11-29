@@ -23,7 +23,7 @@ chrono = "0.4"
 eventsource-stream = "0.2"
 futures = "0.3"
 tokio-postgres = "0.7"
-systemd = "0.10"
+systemd = "0.11"
 metrics = "0.24"
 metrics-util = "0.20"
 metrics-exporter-prometheus = "0.18"
@@ -31,7 +31,7 @@ deunicode = "1.4"
 urlencoding = "2"
 httpdate = "1"
 redis = { version = "1", features = ["tokio-comp", "connection-manager"] }
-lru = "0.18"
+lru = "0.19"
 
 [profile.release]
 lto = true

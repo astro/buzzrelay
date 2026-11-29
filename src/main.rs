@@ -431,7 +431,7 @@ async fn main() {
     let server = axum::serve(listener, app.into_make_service());
 
     tracing::info!("serving on {}", addr);
-    systemd::daemon::notify(false, [(systemd::daemon::STATE_READY, "1")].iter())
+    systemd::daemon::notify([(systemd::daemon::STATE_READY, "1")].iter())
         .unwrap();
     server.await
         .unwrap();
